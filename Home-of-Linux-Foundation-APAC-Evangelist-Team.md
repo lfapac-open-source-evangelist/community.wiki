@@ -13,5 +13,4 @@ Welcome to the Linux Foundation APAC Evangelist community!
    * Open Source Education and Talent Development
    * Open Hardware
 * **Evangelist Meeting Miniutes**
-   * [January 13, Kick-Off](https://github.com/lfapac-open-source-evangelist/community/wiki/Home---Welcome!) 
-   * [February 16](https://github.com/lfapac-open-source-evangelist/community/wiki/Evangelist-meeting-February-16,-2022)
+   * [SIG sync up meetings](https://github.com/lfapac-open-source-evangelist/community/wiki/Evangelist-community-meeting-minutes)
