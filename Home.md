@@ -13,4 +13,4 @@
    * Open Source Education and Talent Development
    * Open Hardware
 * **Evangelist Meeting Miniutes**
-   * [Monthly Sync Up Meeting Miniutes](https://github.com/lfapac-open-source-evangelist/community/wiki/Evangelist-community-meeting-minutes) 
+   * [Monthly Sync Up Meeting Miniutes](https://github.com/lfapac-open-source-evangelist/community/wiki/Monthly-Sync-Up-Meeting-Miniutes) 
