@@ -13,8 +13,7 @@ Any slides for the meeting
 **Attendees**
 | Cloud Native  | Blockchain | ML/DL/AI  | OSPO | Edge  | FinOps | OpenSSF  | Education | Open HW  |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Ailin Yang  | Michael Su  | Xingyou Chen  | Jiansheng Li  | Tiejun Chen  | Juliet Wu  | Jinghe Ma  | Xudong Guo  | Hudi Hou  |
 
 
 **Topics**
