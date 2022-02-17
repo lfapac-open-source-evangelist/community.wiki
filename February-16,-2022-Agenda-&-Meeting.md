@@ -11,7 +11,7 @@ recording video File： [Download here](https://zoom.us/rec/play/kJRwr57CGuU7piG
 Any slides for the meeting
 
 **Attendees**
-
+![Attendees of Meeting Feb 16, 2022](https://github.com/lfapac-open-source-evangelist/community/blob/main/Attendees20220216.png)
 **Chairs of SIGs**
 
 | Cloud Native  | Blockchain | ML/DL/AI  | OSPO | Edge  | FinOps | OpenSSF  | Education | Open HW  |
