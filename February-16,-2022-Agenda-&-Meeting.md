@@ -4,6 +4,8 @@
 3.  
 **Attendees**  
 ![Attendees of Meeting Feb 16, 2022](https://github.com/lfapac-open-source-evangelist/community/blob/main/Attendees20220216.png)
+
+## Host ： Jiansheng Li as Chairperson
 **Chairs of SIGs**  
 | Cloud Native  | Blockchain | ML/DL/AI  | OSPO | Edge  | FinOps | OpenSSF  | Education | Open HW  |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
