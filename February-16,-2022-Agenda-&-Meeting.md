@@ -11,9 +11,11 @@ recording video File： [Download here](https://zoom.us/rec/play/kJRwr57CGuU7piG
 Any slides for the meeting
 
 **Attendees**
+**Chairs of SIGs**
 | Cloud Native  | Blockchain | ML/DL/AI  | OSPO | Edge  | FinOps | OpenSSF  | Education | Open HW  |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Ailin Yang  | Michael Su  | Xingyou Chen  | Jiansheng Li  | Tiejun Chen  | Juliet Wu  | Jinghe Ma  | Xudong Guo  | Hudi Hou  |
+**Evangelist**
 
 
 **Topics**
