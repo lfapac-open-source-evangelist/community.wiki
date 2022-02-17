@@ -19,6 +19,9 @@ Any slides for the meeting
 | Ailin Yang  | Michael Su  | Xingyou Chen  | Jiansheng Li  | Tiejun Chen  | Juliet Wu  | Jinghe Ma  | Xudong Guo  | Hudi Hou  |
 
 **Evangelist**
-
+Jerry Tan
+Xu An
+Zhiqiang Yu
+Rich Zhao
 
 **Topics**
