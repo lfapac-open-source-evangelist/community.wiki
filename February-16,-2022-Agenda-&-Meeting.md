@@ -11,7 +11,7 @@ recording video File： [Download here](https://zoom.us/rec/play/kJRwr57CGuU7piG
 Any slides for the meeting
 
 **Attendees**
-| First Header  | Second Header | First Header  | Second Header | First Header  | Second Header | First Header  | Second Header | First Header  |
+| Cloud Native  | Blockchain | ML/DL/AI  | OSPO | Edge  | FinOps | OpenSSF  | Education | Open HW  |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
