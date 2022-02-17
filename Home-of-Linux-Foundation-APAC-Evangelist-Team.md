@@ -12,5 +12,5 @@ Welcome to the Linux Foundation APAC Evangelist community!
    * OpenSSF
    * Open Source Education and Talent Development
    * Open Hardware
-* **Meeting Miniutes**
+* **Evangelist Meeting Miniutes**
    * Feb 16
