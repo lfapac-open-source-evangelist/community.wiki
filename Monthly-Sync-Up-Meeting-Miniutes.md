@@ -1,2 +1,2 @@
-* [February 16](https://github.com/lfapac-open-source-evangelist/community/wiki/Evangelist-meeting-February-16,-2022)
+* [February 16, 2022 Agenda & Meeting](https://github.com/lfapac-open-source-evangelist/community/wiki/February-16,-2022-Agenda-&-Meeting)
 
