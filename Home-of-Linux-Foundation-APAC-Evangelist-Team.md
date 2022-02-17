@@ -1,7 +1,16 @@
 Welcome to the Linux Foundation APAC Evangelist community!
 
-* **SIGs**
-   * OSPO
+* **Working Groups / Special Interest Groups**
+   * Outreach (Marketing+ Events + PR)
+   * Alliance (Government and other OSS organizations)
    * Cloud Native
-
+   * Blockchain
+   * ML/DL/AI
+   * OSPO
+   * Edge
+   * FinOps
+   * OpenSSF
+   * Open Source Education and Talent Development
+   * Open Hardware
 * **Meeting Miniutes**
+   * Feb 16
