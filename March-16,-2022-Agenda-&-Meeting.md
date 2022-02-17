@@ -1,4 +1,4 @@
-LFAPAC Open Source Evangelist Monthly Sync Up Meeting  
+**LFAPAC Open Source Evangelist Monthly Sync Up Meeting**  
 When  
 Monthly from 8pm to 9pm on the third Wednesday from Wed Mar 16 to Sat Dec 31 Hong Kong Standard Time  
 Where  
