@@ -1,5 +1,6 @@
 ## Topics  
 
+0. Sync key information.
 1. Do you need help? If yes, what's that? 
 2. In the next month, do you have planing for organize meetup or other event? 
 3. other things.
