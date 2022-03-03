@@ -1,14 +1,30 @@
-**Topics**  
-1.  
-2.  
-3.  
-**LFAPAC Open Source Evangelist Monthly Sync Up Meeting**  
-When  
+## Topics  
+
+1. Do you need help? If yes, what's that? 
+2. In the next month, do you have planing for organize meetup or other event? 
+3. other things.
+
+## LFAPAC Open Source Evangelist Monthly Sync Up Meeting
+
+### When 
+ 
 Monthly from 8pm to 9pm on the third Wednesday from Wed Mar 16 to Sat Dec 31 Hong Kong Standard Time  
-Where  
+
+### Where  
+
 https://zoom.us/j/92436035783 (map)  
+
 Calendar  
 osevangelist@apac.linux.com  
-Who  
-mcheung@linux.com - organizer  
-osevangelist@apac.linux.com  
+
+### Who need attend this meeting
+
+* SIG Chair need 
+* SIG co-chair should 
+* SIG member , please feel free 
+
+## host and organize
+
+Jiansheng Li 
+
+## recording volunteer calling
