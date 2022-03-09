@@ -2,8 +2,9 @@
 
 0. Sync work information and schedule.
 1. Do you need help? If yes, what's that? 
-2. In the next month, do you have planing for organize meetup or other event? 
-3. other things.
+2. IOSF in ShangHai  
+3. In the next month, do you have planing for organize meetup or other event? 
+4. other things.
 
 ## LFAPAC Open Source Evangelist Monthly Sync Up Meeting
 
