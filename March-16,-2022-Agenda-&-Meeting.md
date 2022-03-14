@@ -4,7 +4,9 @@
 1. Do you need help? If yes, what's that? 
 2. IOSF in ShangHai  
 3. In the next month, do you have planing for organize meetup or other event? 
-4. other things.
+4. eBPF introduction and meaning of all SIG.
+5. CNCF 2021 survey (Cloud native SIG )
+6. other things.
 
 ## LFAPAC Open Source Evangelist Monthly Sync Up Meeting
 
