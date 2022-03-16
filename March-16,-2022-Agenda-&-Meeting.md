@@ -1,6 +1,8 @@
 ## Topics  
 
 0. Sync work information and schedule. (20 min)
+Jinghe Ma: OpenSSF, Meetup was canceled.
+Hing Yang: CAICT will join the OpenSSF in near Future
 1. Do you need help? If yes, what's that?  ( unknown )
 2. IOSF in ShangHai  (10 min)
 3. In the next month, do you have planing for organize meetup or other event? (3 min)
