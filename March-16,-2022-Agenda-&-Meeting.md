@@ -5,7 +5,7 @@
 > 2. OSPO: Jiansheng Li:OSPOlogy study on TODO group's report. OSPO meetup of ByteDance's announcement of OSPO.
 > 3. Education: Xudong Guo: All evangelist can get access to LF tranings. Please contact Maggie Chueng. Regular meeting is started.
 > 4. BlockChain: Micheale Su: We had first meeting in this month. Zhenhua will do some webinar. Afatu will write some artiles on wechat.
-> 5.
+> 5. Finos: Juliet Wu: Add new members to the SIG.
 1. Do you need help? If yes, what's that?  ( unknown )
 2. IOSF in ShangHai  (10 min)
 3. In the next month, do you have planing for organize meetup or other event? (3 min)
