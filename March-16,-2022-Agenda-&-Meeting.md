@@ -1,12 +1,12 @@
 ## Topics  
 
-0. Sync work information and schedule.
-1. Do you need help? If yes, what's that? 
-2. IOSF in ShangHai  
-3. In the next month, do you have planing for organize meetup or other event? 
-4. eBPF introduction and meaning of all SIG.
-5. CNCF 2021 survey (Cloud native SIG )
-6. other things.
+0. Sync work information and schedule. (20 min)
+1. Do you need help? If yes, what's that?  ( unknown )
+2. IOSF in ShangHai  (10 min)
+3. In the next month, do you have planing for organize meetup or other event? (3 min)
+4. eBPF introduction and meaning of all SIG. (5 min)
+5. CNCF 2021 survey (Cloud native SIG  5 min)
+6. other things(what about OpenSSF? most popular topic recently). (10 min)
 
 ## LFAPAC Open Source Evangelist Monthly Sync Up Meeting
 
