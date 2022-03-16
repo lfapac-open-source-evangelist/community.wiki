@@ -2,7 +2,9 @@
 
 0. Sync work information and schedule. (20 min)
 > 1. OpenSSF: Jinghe Ma: Meetup was canceled. Hing Yang: CAICT will join the OpenSSF in near Future
-> 2. OSPO: OSPOlogy study on TODO group's report. OSPO meetup of ByteDance's announcement of OSPO.
+> 2. OSPO: Jiansheng Li:OSPOlogy study on TODO group's report. OSPO meetup of ByteDance's announcement of OSPO.
+> 3. Education: Xudong Guo: All evangelist can get access to LF tranings. Please contact Maggie Chueng. Regular meeting is started.
+> 4. BlockChain:
 1. Do you need help? If yes, what's that?  ( unknown )
 2. IOSF in ShangHai  (10 min)
 3. In the next month, do you have planing for organize meetup or other event? (3 min)
