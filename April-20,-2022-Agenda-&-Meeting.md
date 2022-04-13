@@ -46,5 +46,10 @@ osevangelist@apac.linux.com
 
 Jiansheng Li 
 
-## record volunteer 
+## notes volunteer 
 
+ZhiQiang
+
+## host and organize Next time
+
+@zhiqiang
