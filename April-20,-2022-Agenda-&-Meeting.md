@@ -2,7 +2,7 @@
 
 0. Sync work information and schedule. (20 min)
 
-* **OpenSSF**: 
+* **OpenSSF**: OpenSSF China Group, Hin Yang & Jinghe Ma
 * **OSPO**: 
 * **Education**: 
 * **BlockChain**: 
