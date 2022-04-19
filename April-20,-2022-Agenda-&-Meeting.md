@@ -6,7 +6,7 @@
 * **OSPO**: 
 * **Education**: 
 * **BlockChain**: 
-* **Finos**: 
+* **FinOps**: 
 * **CNCF**：
 * **Hardware**: 
 * **AI/Data**: 
