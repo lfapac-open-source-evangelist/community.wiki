@@ -3,6 +3,7 @@
 0. Sync work information and schedule. (20 min)
 
 * **OpenSSF**: OpenSSF China Group, Hin Yang & Jinghe Ma
+  - Connection of LF APAC Evangelist Team with Global Team, OpenSSF China Group (Slides by Hin Yang)
   - Talent Development for Open Source Security.
   - [Open Source Supply Chain Security Survey](https://www.research.net/r/KNFMBTR?lang=zh)
   - IOSF(OpenSSF topic)
