@@ -26,7 +26,7 @@
 
 1. Do you need help? If yes, what's that?  (unknown)
 2. IOSF-quick update/ event postpone because of COVID.（3min)
-  - Maggie: get information from organizer, it will be posted.
+Maggie: get information from organizer, it will be posted. Guangzhou will be alternative choice.
 5. In the next month, do you have planing for organize meetup or other event? (3 min)
 6. other things(what about OpenSSF? most popular topic recently). (10 min)
 
