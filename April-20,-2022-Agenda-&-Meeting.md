@@ -62,7 +62,7 @@ Jiansheng Li
 
 ## notes volunteer 
 
-ZhiQiang
+Zhi Qiang
 
 ## host and organize Next time
 
