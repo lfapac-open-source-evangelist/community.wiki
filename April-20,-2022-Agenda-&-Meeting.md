@@ -17,7 +17,7 @@
 * **BlockChain**: 
 * **FinOps**: 
 * **CNCF**： Ailin Yang
-  - Not active recently
+  - Share some topics on CNCF channels
 * **Hardware**: 
 * **AI/Data**: 
 * **Edge**: 
