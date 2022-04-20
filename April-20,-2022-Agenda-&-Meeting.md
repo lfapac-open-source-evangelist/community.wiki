@@ -4,6 +4,8 @@
 
 * **OpenSSF**: OpenSSF China Group, Hin Yang & Jinghe Ma
   - Talent Development for Open Source Security.
+  - [Open Source Supply Chain Security Survey](https://www.research.net/r/KNFMBTR?lang=zh)
+  - IOSF(OpenSSF topic)
 * **OSPO**: 
 * **Education**: 
   - Speaking opportunities
