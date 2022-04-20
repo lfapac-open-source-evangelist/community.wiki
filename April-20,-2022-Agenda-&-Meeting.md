@@ -19,6 +19,7 @@
 2. IOSF-quick update/ event postpone because of COVID.（3min)
 5. In the next month, do you have planing for organize meetup or other event? (3 min)
 6. other things(what about OpenSSF? most popular topic recently). (10 min)
+7. An Open Source activity in WuHan(JiHu Demo Center), at the end of May.(2 min)
 
 (If you have some topic want to discuss, please add here.)
 
