@@ -14,7 +14,8 @@
 * **Education**: MaGGiE Chueng
   - Speaking opportunities
   - CKA Club/Community
-* **BlockChain**: 
+* **BlockChain**:
+  - Share *fly and web 3.0 on online webinar 
 * **FinOps**: 
 * **CNCF**： Ailin Yang
   - Share some topics on CNCF channels
