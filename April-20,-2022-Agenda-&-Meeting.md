@@ -13,11 +13,10 @@
 * **Edge**: 
 
 1. Do you need help? If yes, what's that?  (unknown)
-
 2. IOSF-quick update/ event postpone because of COVID.（3min）
-3. Education SIG（5min）
-  -Speaking opportunities
-  -CKA Club/Community
+3. Education SIG（5min）Maggie
+  - Speaking opportunities
+  - CKA Club/Community
 4. OpenSSF SIG-Talent Development for Open Source Security.（3min）
 5. In the next month, do you have planing for organize meetup or other event? (3 min)
 6. other things(what about OpenSSF? most popular topic recently). (10 min)
