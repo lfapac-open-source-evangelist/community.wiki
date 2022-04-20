@@ -8,13 +8,16 @@
   - Talent Development for Open Source Security. 
   - [Open Source Supply Chain Security Survey](https://www.research.net/r/KNFMBTR?lang=zh)
   - IOSF(OpenSSF topic)
-* **OSPO**: 
-* **Education**: 
+* **OSPO**: Jiansheng Li
+  - OSPO Dialouge by Jiansheng and Tison
+  - How to contribute project to Open Source foundation? Question by Zhiqiang
+* **Education**: MaGGiE Chueng
   - Speaking opportunities
   - CKA Club/Community
 * **BlockChain**: 
 * **FinOps**: 
-* **CNCF**：
+* **CNCF**： Ailin Yang
+  - Not active recently
 * **Hardware**: 
 * **AI/Data**: 
 * **Edge**: 
