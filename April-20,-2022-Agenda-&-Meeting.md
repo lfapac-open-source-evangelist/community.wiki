@@ -18,6 +18,7 @@
 * **FinOps**: 
 * **CNCF**： Ailin Yang
   - Share some topics on CNCF channels
+  - CNCF Reports 2021 review
 * **Hardware**: 
 * **AI/Data**: 
 * **Edge**: 
