@@ -45,7 +45,7 @@ Monthly from 16:00 to 17:00 on the third Wednesday from Wed Mar 16 to Sat Dec 31
 
 https://zoom.us/j/92436035783 (map)  
 
-meeting video record :
+meeting video record : [here](https://zoom.us/rec/play/tssIpyl79lddQUz8A8QV7yDEU3IE7MuLiTaVXwrWbUF_pPz0vstN47v7Usx-oRkpK9pAgLOPay6VhBJX.SmvndmnktQycW2FH)
 
 Calendar  
 osevangelist@apac.linux.com  
