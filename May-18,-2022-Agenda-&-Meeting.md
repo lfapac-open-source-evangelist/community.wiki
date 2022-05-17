@@ -3,10 +3,14 @@
 0. Sync work information and schedule. (20 min)
 
 * **OpenSSF**: 
-  ** Event on May 26
+
+  1. Event on May 26
+
 * **OSPO**: Jiansheng Li
 * **Education**: 
-  ** LF Certification Exam - KCNA
+
+  1. LF Certification Exam - KCNA
+
 * **BlockChain**:
 * **FinOps**:
 * **CNCF**:
