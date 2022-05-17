@@ -3,8 +3,10 @@
 0. Sync work information and schedule. (20 min)
 
 * **OpenSSF**: 
+  ** Event on May 26
 * **OSPO**: Jiansheng Li
-* **Education**:
+* **Education**: 
+  ** LF Certification Exam - KCNA
 * **BlockChain**:
 * **FinOps**:
 * **CNCF**:
@@ -12,9 +14,10 @@
 * **AI/Data**: 
 * **Edge**: 
 
-1. Do you need help? If yes, what's that?  (unknown)
-2. In the next month, do you have planing for organize meetup or other event? (3 min)
-3. other things. (10 min)
+1. Introduce New LF Project: O3DF (10min)
+2. Do you need help? If yes, what's that?  (unknown)
+3. In the next month, do you have planing for organize meetup or other event? (3 min) 
+4. other things. (10 min)
 
 (If you have some topic want to discuss, please add here.)
 
