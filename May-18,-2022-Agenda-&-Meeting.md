@@ -6,10 +6,10 @@
   1. Event on May 26, postponed
   2. OpenSSF China Group. Best Practice SIG will have a meeting with China Group.
   3. Brian and OpenSSF are very busy these days.
-* **OSPO**: Jiansheng Li
+  4. One contact point for OpenSSF, primary contact: hyang@apac.linux.com
+* **OSPO**: Jiansheng Li, TOGO group award, Jiansheng suggested Ma and Yu.
 * **Education**: 
   1. LF Certification Exam - KCNA
-
 * **BlockChain**:
 * **FinOps**:
 * **CNCF**:
