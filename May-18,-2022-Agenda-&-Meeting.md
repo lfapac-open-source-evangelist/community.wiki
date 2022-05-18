@@ -9,15 +9,22 @@
   4. One contact point for OpenSSF, primary contact: hyang@apac.linux.com
 * **OSPO**: Jiansheng Li, TOGO group award, Jiansheng suggested Ma and Yu.
 * **Education**: 
-  1. LF Certification Exam - KCNA
+  1. LF Certification Exam - KCNA, all evangelists are welcome to apply, contact MaGGiE
+  2. Name of KCNA, Xudong Guo, Jiansheng suggested mail it.
 * **BlockChain**:
+  1. Richard Zhao, some webinar, filefly, tranlate 2 topics on it
+  2. We need more support for BlockChain SIG
 * **FinOps**:
+  Hin Yang, 1. Focus on EU and NA first.
 * **CNCF**:
+  Ailin, 1.Istio was contributed to CNCF
+  Hin, plan to invite Jimmy Song for a webinar
 * **Hardware**: 
 * **AI/Data**: 
+  Hin, Junping is planning some events and new project.
 * **Edge**: 
 
-1. Introduce New LF Project: O3DF (10min)
+1. Introduce New LF Project: O3DF (10min) Hin Yang
 2. Do you need help? If yes, what's that?  (unknown)
 3. In the next month, do you have planing for organize meetup or other event? (3 min) 
 4. other things. (10 min)
