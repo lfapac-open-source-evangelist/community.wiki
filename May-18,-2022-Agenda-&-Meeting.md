@@ -3,12 +3,11 @@
 0. Sync work information and schedule. (20 min)
 
 * **OpenSSF**: 
-
-  1. Event on May 26
-
+  1. Event on May 26, postponed
+  2. OpenSSF China Group. Best Practice SIG will have a meeting with China Group.
+  3. Brian and OpenSSF are very busy these days.
 * **OSPO**: Jiansheng Li
 * **Education**: 
-
   1. LF Certification Exam - KCNA
 
 * **BlockChain**:
