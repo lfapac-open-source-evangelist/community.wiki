@@ -28,6 +28,9 @@
 2. Do you need help? If yes, what's that?  (unknown)
    Rich Zhao, Block Chain SIG is not active.
 3. In the next month, do you have planing for organize meetup or other event? (3 min) 
+   LF University will plan lots of events.
+   Jiansheng suggest more online webinar.
+   Jinghe Ma asked LF APAC's account for webinar（推流账号）
 4. other things. (10 min)
 
 (If you have some topic want to discuss, please add here.)
