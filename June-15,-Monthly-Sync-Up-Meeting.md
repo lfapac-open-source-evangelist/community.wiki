@@ -98,5 +98,9 @@ Zhiqiang
 ## notes volunteer 
 
 
-
 ## host and organize Next time
+
+## Action term
+
+1. Using GitHub pages as Evangelist team's web page.
+2. **Organization do not have the knowledge how to donate the project to Foundation**.
