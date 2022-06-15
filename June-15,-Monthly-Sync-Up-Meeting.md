@@ -3,6 +3,7 @@
 0. Sync work information and schedule. (20 min)
 
 * **OpenSSF**: 
+1. [Gitsign](https://github.com/sigstore/gitsign)
 * **OSPO**: 
 * **Education**: 
 * **BlockChain**:
