@@ -14,13 +14,10 @@
 * **O3DE**:
 * **Translation**:
 
- 1. Please add Translation SIG under SIG updates (Rich) 
-
-* **Other work group**:
+* **Other items**:
 
 1. Quick update on Events - IOSF (Maggie)
 2. SIG WeChat group Discussion (Donald)
-
 
 (If you have some topic want to discuss, please add here.)
 
