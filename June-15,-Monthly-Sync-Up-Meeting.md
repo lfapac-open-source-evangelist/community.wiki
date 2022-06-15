@@ -3,7 +3,10 @@
 0. Sync work information and schedule. (20 min)
 
 * **OpenSSF**: 
-1. [Gitsign](https://github.com/sigstore/gitsign)
+
+1. what is [Gitsign](https://github.com/sigstore/gitsign). need advocate.
+2.  CSDN live talking 
+
 * **OSPO**: 
 * **Education**: 
 * **BlockChain**:
