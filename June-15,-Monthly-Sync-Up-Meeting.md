@@ -80,7 +80,7 @@ this time is June 15, 2022.
 ### Where  
 https://zoom.us/j/92436035783 (map)  
 
-meeting video record : [here]
+meeting video record : [part1]( https://zoom.us/rec/play/rBBY7eTXYvLedAyXbnHzUwOQaodERusqihyprBTz0q0K494ZP2bJd9TIj0SrZzFRokmcPIab1PWdQfw.ccTsShbAlTRHtN-3) and [part2](https://zoom.us/rec/play/GB_QV9VwJHX_S_9I7yRqNjGxqzNsobDu5FjasDp1Z2JtzY4eq3oT4O2nioQaxaWRx6m00vHhP35k5Z4K.pTVRB7j5ON65U4yz?autoplay=true)
 
 Calendar  
 osevangelist@apac.linux.com  
