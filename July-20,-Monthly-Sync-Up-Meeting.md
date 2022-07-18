@@ -20,6 +20,12 @@
 
 (If you have some topic want to discuss, please add here.)
 
+4. More event is coming:
+
+- IOSF updates (9.15~ 9.17 shenzhen)
+- AICon
+- GOTC
+
 ## LFAPAC Open Source Evangelist Monthly Sync Up Meeting
 
 ### When 
