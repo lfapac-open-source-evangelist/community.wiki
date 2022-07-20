@@ -4,44 +4,44 @@
 
 * **OpenSSF**: 
 
-  ** set up China work group ** 
+  **set up China work group** 
 
-  ** kickoff for webinar （two weeks ago.）** 
+  **kickoff for webinar （two weeks ago.)** 
 
-  ** Meetup upcoming this Friday. SBOM etc. ** 
+  **Meetup upcoming this Friday. SBOM etc.** 
 
 * **OSPO**: 
    
-  ** try new way next half year， keep SIG active. **
+  **try new way next half year， keep SIG active.**
 
 * **Education**: 
  
-  ** Initiate some common learning and sharing activities. ** 
+  **Initiate some common learning and sharing activities.** 
 
-  ** Initiate fixed-cycle learning activities. （Lijiansheng） ** 
+  **Initiate fixed-cycle learning activities. （Lijiansheng）** 
  
 * **Translation**:
 
- ** Focus on quality. and review translated articles.** 
+ **Focus on quality. and review translated articles.** 
 
- ** Next target. ** 
+ **Next target.** 
 
 * **BlockChain**: 
 * **Finos**: 
 
 * **CNCF**：
  
-  ** member talking to each other next few days.**
+  **member talking to each other next few days.**
 
-  ** lots of good projects need promote.** 
+  **lots of good projects need promote.** 
 
 * **Hardware**: 
 
 * **AI/Data**: 
 
-  ** AICon  next month.** 
+  **AICon  next month.** 
 
-  ** jerry@zliilz can help us **
+  **jerry@zliilz can help us **
 
 * **Edge**: 
 
@@ -66,9 +66,9 @@
 
 5. Evangelist sync up meeting and others topics discuss.(Jiansheng 10 min)
 
- ** change monthly to bi-weekly sync up meeting.
+ - change monthly to bi-weekly sync up meeting.
 
- ** LFAPAC evangelists webinar (learning together). @Mike will create repo and first issue (how to develop community?)
+ - LFAPAC evangelists webinar (learning together). @Mike will create repo and first issue (how to develop community?)
 
 ## LFAPAC Open Source Evangelist bi-weekly Sync Up Meeting
 
@@ -82,6 +82,10 @@ bi-weekly from 16:00 to 17:00 on the third Wednesday from Wed Mar 16 to Sat Dec 
 https://zoom.us/j/92436035783 (map)  
 
 meeting video record :
+
+- [Recording 1:](https://zoom.us/rec/play/-r1OKBrQ5LCJgx-ST_L8txEdMB0SvRDZoIeCR47mykssAzCySujIUY13PXKKwWxGMVHO0Hbg_90FMu-N.KQvteG07yYAiI3_E)
+- [Recording 2:](https://zoom.us/rec/play/wpV9G-QklmHMsHPpEGnlyCQUrVDiO1HcdhW-LFKGUQlZ--dOPx66FAsmmiOy9xlJCRsM9ltOkZAao7MP.H_eN25xg1wxjXBTk)
+- [Recording 3:](https://zoom.us/rec/play/NHrElcP6KoFAz34QcuU0DDnY0Zu3Ro_ULk6KDRCUdyOKxUTlK46JI6qO4JCjhoHK3W5bQJECtz3v38SV.ElLr_GbxnAIxHdXt)
 
 Calendar  
 osevangelist@apac.linux.com  
