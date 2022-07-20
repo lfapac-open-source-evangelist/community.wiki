@@ -26,6 +26,8 @@
 - AICon
 - GOTC
 
+5. Evangelist sync up meeting and others topics discuss.(Jiansheng 10 min)
+
 ## LFAPAC Open Source Evangelist Monthly Sync Up Meeting
 
 ### When 
