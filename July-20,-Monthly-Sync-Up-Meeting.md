@@ -30,7 +30,7 @@
 
 ### When 
 
-Monthly from 8pm to 9pm on the third Wednesday from Wed Mar 16 to Sat Dec 31 Hong Kong Standard Time  
+Monthly from 16:00 to 17:00 on the third Wednesday from Wed Mar 16 to Sat Dec 31 Hong Kong Standard Time  
 
 ### Where  
 
