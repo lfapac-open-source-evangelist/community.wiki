@@ -5,7 +5,9 @@
 * **OpenSSF**: 
 
   ** set up China work group ** 
+
   ** kickoff for webinar （two weeks ago.）** 
+
   ** Meetup upcoming this Friday. SBOM etc. ** 
 
 * **OSPO**: 
@@ -15,11 +17,13 @@
 * **Education**: 
  
   ** Initiate some common learning and sharing activities. ** 
+
   ** Initiate fixed-cycle learning activities. （Lijiansheng） ** 
  
 * **Translation**:
 
  ** Focus on quality. and review translated articles.** 
+
  ** Next target. ** 
 
 * **BlockChain**: 
@@ -28,6 +32,7 @@
 * **CNCF**：
  
   ** member talking to each other next few days.**
+
   ** lots of good projects need promote.** 
 
 * **Hardware**: 
@@ -35,6 +40,7 @@
 * **AI/Data**: 
 
   ** AICon  next month.** 
+
   ** jerry@zliilz can help us **
 
 * **Edge**: 
@@ -61,6 +67,7 @@
 5. Evangelist sync up meeting and others topics discuss.(Jiansheng 10 min)
 
  ** change monthly to bi-weekly sync up meeting.
+
  ** LFAPAC evangelists webinar (learning together). @Mike will create repo and first issue (how to develop community?)
 
 ## LFAPAC Open Source Evangelist bi-weekly Sync Up Meeting
