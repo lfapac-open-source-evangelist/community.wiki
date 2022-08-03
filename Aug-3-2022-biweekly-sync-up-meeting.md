@@ -4,35 +4,35 @@
 
 * **OpenSSF**: 
 
- *  share in OpenAtom Conference with a panel. 
- *  CAICT 云大所 want to cooperation on OpenSSF. need more communction.
- *  trend： OpenAtom is good partner～ 
+ **  share in OpenAtom Conference with a panel. 
+ **  CAICT 云大所 want to cooperation on OpenSSF. need more communction.
+ **  trend： OpenAtom is good partner～ 
 
 * **OSPO**: 
 
- * plan to hold Meetup in Beijing next month.
+ ** plan to hold Meetup in Beijing next month.
  
 * **Education**: 
 
- * biweekly to weekly meeting.
- * organize guest to discuss panel content in August.
- * Suggest advocate more free course. 
+ ** biweekly to weekly meeting.
+ ** organize guest to discuss panel content in August.
+ ** Suggest advocate more free course. 
 
 * **Translate**:
 
- * 《A Guide to Enterprise Open Source》Chinese version come soon.
- * announce webinar（rich）
- * translating SBOM. 
+ ** 《A Guide to Enterprise Open Source》Chinese version come soon.
+ ** announce webinar（rich）
+ ** translating SBOM. 
  
 * **CNCF**：
 
-  * learning CNCF incubating/sandbox etc. thanks Donald. 
-  * Plan to run Meetup in BeiJing next month.
-  * visit some company.
+  ** learning CNCF incubating/sandbox etc. thanks Donald. 
+  ** Plan to run Meetup in BeiJing next month.
+  ** visit some company.
 
 * **BlockChain**: 
 
-  * discuss Web 3 topic in the next meeting.
+  ** discuss Web 3 topic in the next meeting.
 
 ----------
 
