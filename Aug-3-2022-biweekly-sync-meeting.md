@@ -13,7 +13,7 @@
 
 there is no report over half a year. 
 
-* **Finos**: 
+* **FinOps**: 
 * **Hardware**: 
 * **AI/Data**: 
 * **Edge**: 
@@ -21,7 +21,7 @@ there is no report over half a year.
 
 1. Do you need help? If yes, what's that?  (unknown)
 
-2. IOSF in Shenzhen  (10 min)
+2. IOSF in Shanghai, GOTC in Shenzhen  (5 min)
 
 3. In the next month, do you have planing for organize meetup or other event? (3 min)
 4. other things(what about OpenSSF? most popular topic recently). (10 min)
