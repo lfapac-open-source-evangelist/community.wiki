@@ -4,9 +4,9 @@
 
 * **OpenSSF**: 
 
- **  share in OpenAtom Conference with a panel. 
- **  CAICT 云大所 want to cooperation on OpenSSF. need more communction.
- **  trend： OpenAtom is good partner～ 
+**  share in OpenAtom Conference with a panel. 
+**  CAICT 云大所 want to cooperation on OpenSSF. need more communction.
+**  trend： OpenAtom is good partner～ 
 
 * **OSPO**: 
 
