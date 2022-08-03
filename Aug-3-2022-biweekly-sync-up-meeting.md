@@ -4,7 +4,7 @@
 
 * **OpenSSF**: 
 
-   * share in OpenAtom Conference with a round table. 
+   * share OpenSSF topics with a round table in OpenAtom Conference . 
    * CAICT 云大所 want to cooperation on OpenSSF. need more communction.
    * trend： OpenAtom is good partner～ 
 
