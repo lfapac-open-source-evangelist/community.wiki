@@ -4,10 +4,11 @@
 
 * **LFAPAC OpenSource Evangelist Team plan and report**：
  
-  * SIG work report （half year or each quarter）
-  * promote evangelist action
+  * SIG work report (half year or each quarter)
+  * Promote evangelist action
+  * Systematic review of evangelist activities, the path of promotion ourself, how to reach for corresponding opportunities
 
-* **OpenSSF**: 
+ * **OpenSSF**: 
 
 
 * **OSPO**: 
