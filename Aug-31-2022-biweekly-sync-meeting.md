@@ -3,29 +3,40 @@
 0. Sync work information and schedule. (20 min)
 
 * **LFAPAC OpenSource Evangelist Team plan and report**：
- 
+
+  * FireChat weekly.
+  * 适兕 will visit evangelist in Beijing.
+  * evangelist team brand promote. 
 
  * **OpenSSF**: 
-  * 
+
+  * planning to hold meetup. about open source project best practice for security. (December)
+  * IOSF 2022 Roundtable discuss.
 
 * **OSPO**: 
 
   * CAICT ask SIG member write message for case study local.
+  * Neteasy want to OSPO SIG visit them office in HongZhou.
+  * prepare for GOTC Booth or track/sub-forum
+  * ZTE OSPO officer go to Open Source Summit EU
  
 * **Education**: 
 
   * IOSF2022-Education Sub-Forum - Open Source Education Roundtable 
+  * Liu Jie and xudong host roundtable.
 
 * **Translate**:
 
-  * 
+  * live show next Monday.
+  * 3 booklets translating.
 
-* **CNCF**：
+* ** CNCF **：
   
-  * 
+  * planning to hold meetup next month.
 
 * **BlockChain**: 
- 
+
+  * ZhiQiang update ED of Hyperledger.
 
 ----------
 
@@ -45,7 +56,7 @@ there is no report over half a year.
  
 
 * GOTC - quick update
-
+   * Nope
 
 3. FireChat Session 1 every Tuesday need you！ 
 
