@@ -14,6 +14,7 @@
  
 * **Education**: 
 
+  * IOSF2022-Education Sub-Forum - Open Source Education Roundtable 
 
 * **Translate**:
 
