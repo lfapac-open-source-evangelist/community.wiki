@@ -46,8 +46,8 @@ there is no report over half a year.
 1. Do you need help? If yes, what's that?  (unknown)
  
 
-* GOTC - quick update
-   * Nope
+* IOSF/GOTC - quick update
+   
 
 3. FireChat Session 1 every Tuesday need you！ 
 
