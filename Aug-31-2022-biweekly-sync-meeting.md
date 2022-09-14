@@ -72,7 +72,7 @@ https://zoom.us/j/92436035783 (map)
 
 meeting video record :
 
-[Zoom Recording]()
+[Zoom Recording](https://zoom.us/rec/play/eXjMyWaFTbsqeMhqg_IdyaMd7qwO4J9pJkf--D12Cz0niI21ZSiqRRP5w2FsrO_BZckQNya7e512G6qF.Wuw_B_OoXrGXH7rp)
 
 Calendar  
 osevangelist@apac.linux.com  
