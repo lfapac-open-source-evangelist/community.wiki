@@ -14,7 +14,7 @@
 
 * **OSPO**: 
 
-  * evangelist OSPO Chair want to visit planing
+  * evangelist OSPO Chair want to visit planing ：[proposal](https://docs.qq.com/doc/DUGlGb1VYdFJiU2NV)
  
  
 * **Education**: 
