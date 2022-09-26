@@ -80,7 +80,7 @@ osevangelist@apac.linux.com
 
 ## host and organize
 
-ZhiQiang Yu
+Jiansheng Li
 
 ## record volunteer 
 
