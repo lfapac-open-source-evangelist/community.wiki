@@ -16,7 +16,7 @@
 
 * **OSPO**: 
 
-  * evangelist OSPO Chair want to visit planing ：[proposal](https://docs.qq.com/doc/DUGlGb1VYdFJiU2NV) there is no input.
+  * evangelist OSPO Chair want to visit planing ：[proposal](https://docs.qq.com/doc/DUGlGb1VYdFJiU2NV) ，any input is welcome
   * OSPOCon China/Asia 2023 planning?
   * planning to hold a meetup in HangZhou, CFP , Neteasy OSPO host.
  
@@ -53,7 +53,7 @@ there is no report over half a year.
   * delay 
    
 
-3. FireChat Session 1 every Tuesday need you！ 
+3. LFOSSA - 人才激勵計劃 - LiFT Scholarship  (MaGGiE)
 
 ## LFAPAC Open Source Evangelist Monthly Sync Up Meeting
 
