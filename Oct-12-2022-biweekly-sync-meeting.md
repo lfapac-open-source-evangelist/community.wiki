@@ -4,10 +4,10 @@
 
 * **LFAPAC OpenSource Evangelist Team plan and report**：
 
-  * FireChat weekly.(end first session)
-  * 适兕 will visit evangelist in Beijing.( ailin yang)
+  * FireChat weekly.(second session collect suggestion.)
+  * 适兕 visited evangelist in Beijing.()
   * evangelist team brand promote. 
-  * find more evangelist. (next week will discuss after 10-1 vacation)
+  *
 
  * **OpenSSF**: 
 
