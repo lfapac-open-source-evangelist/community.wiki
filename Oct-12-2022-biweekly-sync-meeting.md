@@ -6,8 +6,8 @@
 
   * FireChat weekly.(second session collect suggestion.)
   * 适兕 visited evangelist in Beijing.()
-  * evangelist team brand promote. 
-  *
+  * evangelist team special meeting (how to motivate and more evangelist join us.)
+  * 
 
  * **OpenSSF**: 
 
@@ -19,7 +19,7 @@
 
   * evangelist OSPO Chair want to visit planing ：[proposal](https://docs.qq.com/doc/DUGlGb1VYdFJiU2NV) ，any input is welcome
   * OSPOCon China 2023 for GOTC. collect more presentation.  
-  * OSPOCon China 2022 planning～ ([proposal](https://docs.qq.com/doc/DUGFhYkVYeE5nTldv) )
+  * OSPO Summit 2022 planning～ ([proposal](https://docs.qq.com/doc/DUGFhYkVYeE5nTldv) )
   * planning to hold a meetup in HangZhou, CFP , Neteasy OSPO host.
  
 * **Education**: 
