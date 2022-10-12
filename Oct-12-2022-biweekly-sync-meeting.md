@@ -28,15 +28,18 @@
 
 * **Translate**:
 
-  * 
+  * need art/designe 
 
 * ** CNCF **：
   
   * planning to hold meetup next month.
+  * Cloud Hypervisor meetup planning.
+  * offline visit is important.
 
-* **BlockChain**: 
+* **BlockChain** : 
 
-  * 
+  * ISOF sub-forum. 
+  * O3DECon web3.0 meta-verse, blockchain. 
 
 ----------
 
@@ -52,7 +55,7 @@ there is no report over half a year.
  
 
 * IOSF/GOTC - quick update
-  * delay 
+  * 11.5~6 need more 
    
 
 3. LFOSSA - 人才激勵計劃 - LiFT Scholarship  (MaGGiE)
