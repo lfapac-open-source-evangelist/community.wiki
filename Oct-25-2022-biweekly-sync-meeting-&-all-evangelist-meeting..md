@@ -4,7 +4,7 @@
 
 * **LFAPAC OpenSource Evangelist Team plan and report**：
 
-  * Motivation Discussion of the Evangelist Team (draft)（https://docs.qq.com/doc/DUGltTWNFRmR1TnNm）（all evangelists）
+  * [Motivation Discussion of the Evangelist Team (draft)](https://docs.qq.com/doc/DUGltTWNFRmR1TnNm)（all evangelists）
   * FireChat weekly.(plan second session）
 
  * **OpenSSF**: 
