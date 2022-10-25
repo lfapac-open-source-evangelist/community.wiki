@@ -6,12 +6,12 @@
 
   * FireChat weekly.(second session collect suggestion.)
   * 适兕 visited evangelist in Beijing.()
-  * evangelist team special meeting (how to motivate and more evangelist join us.)
-  * 
+  * evangelist team special meeting (how to motivate and more evangelist join us.) （Jiansheng will organize meeting and write proposal)
+  * call for new evangeslit next year. (Keith, Liu Jie, Ailin suggestion.)
 
  * **OpenSSF**: 
 
-  * ask help to OpenSSF ,more budget.
+  * OpenSSF in IOSF promote article.
   * meetup will host December. (@ma write CFP forms)
   * we need more active in this field. 
 
@@ -24,11 +24,11 @@
  
 * **Education**: 
 
-  * 
+  * attend IOSF ,11.5 morning sub-forum.
 
 * **Translate**:
 
-  * need art/designe 
+  * need art/design.
 
 * ** CNCF **：
   
@@ -60,7 +60,8 @@ there is no report over half a year.
 
 3. LFOSSA - 人才激勵計劃 - LiFT Scholarship  (MaGGiE)
 
-  * 
+  * OSPO Champion article （Jiansheng）
+  * call for volunteer. （Maggie）
 
 ## LFAPAC Open Source Evangelist Monthly Sync Up Meeting
 
@@ -74,7 +75,7 @@ https://zoom.us/j/92436035783 (map)
 
 meeting video record :
 
-[Zoom Recording]()
+[Zoom Recording](https://zoom.us/rec/play/I49_WW6MCjzOluoaX0Wpgb7if1XMYsOtcBBgN1J9CLmXT17UJMh4VtOJZ33D7DzFNvNlNJnT3GWzuzDZ.JeUqiibNWETdwJ_p?autoplay=true)
 
 Calendar  
 osevangelist@apac.linux.com  
