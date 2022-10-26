@@ -17,7 +17,7 @@
 
   * evangelist OSPO Chair want to visit planing ：[proposal](https://docs.qq.com/doc/DUGlGb1VYdFJiU2NV) ，any input is welcome
   * OSPOCon China 2023 for GOTC.  
-  * OSPO Summit 2022 process sync ()
+  * OSPO Summit 2022 process sync [Proposal and Planing](https://docs.qq.com/doc/p/bc523608942ffd8331ba2370f6172ca85e76a690)
   * planning to hold a meetup in HangZhou, CFP , Neteasy OSPO host.(Canceled)
  
 * **Education**: 
