@@ -4,21 +4,18 @@
 
 * **LFAPAC OpenSource Evangelist Team plan and report**：
 
-  * [Motivation Discussion of the Evangelist Team (draft)](https://docs.qq.com/doc/DUGltTWNFRmR1TnNm)（all evangelists）
-  * FireChat weekly.(plan second session）
+  * find more open source evangelists. 
 
  * **OpenSSF**: 
 
-  * ISOF OpenSSFCon
+  * 
   * meetup will host December. (@ma write CFP forms)
   * we need more active in this field. 
 
 * **OSPO**: 
 
-  * evangelist OSPO Chair want to visit planing ：[proposal](https://docs.qq.com/doc/DUGlGb1VYdFJiU2NV) ，any input is welcome
   * OSPOCon China 2023 for GOTC.  
   * OSPO Summit 2022 process sync [Proposal and Planing](https://docs.qq.com/doc/p/bc523608942ffd8331ba2370f6172ca85e76a690)
-  * planning to hold a meetup in HangZhou, CFP , Neteasy OSPO host.(Canceled)
  
 * **Education**: 
 
@@ -26,7 +23,8 @@
 
 * **Translate**:
 
-  * 
+  * <technology debt and open source development> Chinese version.
+  * <a deep into ospo> Chinese version.
 
 * ** CNCF **：
   
@@ -61,7 +59,7 @@ https://zoom.us/j/92436035783 (map)
 
 meeting video record :
 
-[Meeting Recording](https://zoom.us/rec/play/sUyL2VRuDrWBIOY1dqKocdLlNNF3ed_GC3gpmHqiqAjvXm9-TmGCKnAoxPi7Wr90T0AtyFEV4sGoQ0Op.WwGsf0BrYy8RRUqA?autoplay=true)
+[Meeting Recording]()
 
 Calendar  
 osevangelist@apac.linux.com  
