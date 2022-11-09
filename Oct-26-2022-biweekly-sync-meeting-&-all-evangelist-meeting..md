@@ -9,7 +9,7 @@
 
  * **OpenSSF**: 
 
-  * 
+  * ISOF OpenSSFCon
   * meetup will host December. (@ma write CFP forms)
   * we need more active in this field. 
 
@@ -22,7 +22,7 @@
  
 * **Education**: 
 
-  * 
+  * IOSF sub-fourm.
 
 * **Translate**:
 
@@ -61,7 +61,7 @@ https://zoom.us/j/92436035783 (map)
 
 meeting video record :
 
-[Zoom Recording]()
+[Meeting Recording](https://zoom.us/rec/play/sUyL2VRuDrWBIOY1dqKocdLlNNF3ed_GC3gpmHqiqAjvXm9-TmGCKnAoxPi7Wr90T0AtyFEV4sGoQ0Op.WwGsf0BrYy8RRUqA?autoplay=true)
 
 Calendar  
 osevangelist@apac.linux.com  
