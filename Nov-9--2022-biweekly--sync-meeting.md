@@ -8,7 +8,7 @@
 
  * **OpenSSF**: 
 
-  * 
+  * promote security in local. sign up to our platform. united startups offer service.
   * meetup will host December. (@ma write CFP forms)
   * we need more active in this field. 
 
@@ -23,8 +23,8 @@
 
 * **Translate**:
 
-  * <technology debt and open source development> Chinese version.
-  * <a deep into ospo> Chinese version.
+  * 《technology debt and open source development》 Chinese version.
+  * 《a deep into ospo》 Chinese version.
 
 * ** CNCF **：
   
