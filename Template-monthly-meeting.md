@@ -1,50 +1,40 @@
-## Topics   (record)
+# Meeting Minutes of Feb
 
-0. Sync work information and schedule. (20 min)
+- **Time** : Feb 8,20:00-21:00 China Time
+- Zoom Meeting ID: **99387526368**
+- Host： Zhao Zhenhua
 
-* **OpenSSF**: 
-* **OSPO**: 
-* **Education**: 
-* **BlockChain**: 
-* **Finos**: 
-* **CNCF**：
-* **Hardware**: 
-* **AI/Data**: 
-* **Edge**: 
+## Attendee
 
-1. Do you need help? If yes, what's that?  (unknown)
+- Zhao Zhenhua
+- 
 
-2. IOSF in ShangHai  (10 min)
+## Record
 
-3. In the next month, do you have planing for organize meetup or other event? (3 min)
-4. other things(what about OpenSSF? most popular topic recently). (10 min)
+## Topics
 
-(If you have some topic want to discuss, please add here.)
+Sync work information and schedule. (20min)
 
-## LFAPAC Open Source Evangelist Monthly Sync Up Meeting
+### OpenSSF
 
-### When 
+### OSPO
 
-Monthly from 16:00 to 17:00 on the third Wednesday from Wed Mar 16 to Sat Dec 31 Hong Kong Standard Time  
+### Education
 
-### Where  
+### Blockchain
 
-https://zoom.us/j/92436035783 (map)  
+### CNCF
 
-meeting video record :
+### Hardware
 
-Calendar  
-osevangelist@apac.linux.com  
+### AI/Data
 
-### Who need attend this meeting
+### Edge
 
-* SIG Chair need 
-* SIG co-chair should 
-* SIG member , please feel free 
+Do you need help? If yes, what's that? (unknown)
 
-## host and organize
+## IOSF in Shanghai （10min）
 
-Jiansheng Li 
+In the next month, do you have plans to organize a meetup or other event? (3min)
 
-## record volunteer 
-
+other things(what about OpenSSF? most popular topic recently). (10min)
