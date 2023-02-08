@@ -26,8 +26,6 @@
 - [202311](https://github.com/lfapac-open-source-evangelist/community/wiki/202311)
 - [202312](https://github.com/lfapac-open-source-evangelist/community/wiki/202312)
  
-[Meeting Minutes Template](https://github.com/lfapac-open-source-evangelist/community/wiki/Template-monthly-meeting)
-
 ## Archived History Minutes
 
 See **Wiki Sidebar**
