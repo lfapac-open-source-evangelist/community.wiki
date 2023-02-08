@@ -1,9 +1,7 @@
-# Welcome to the Linux Foundation APAC Evangelist Community
-
 ## Working Groups / Special Interest Groups
 
-- Outreach (Marketing+ Events + PR)
-- Alliance (Government and other OSS organizations)
+- Outreach （Marketing+ Events + PR）
+- Alliance （Government and other OSS organizations）
 - Cloud Native
 - Blockchain
 - ML/DL/AI
