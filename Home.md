@@ -21,7 +21,13 @@
 - [202304](https://github.com/lfapac-open-source-evangelist/community/wiki/202304)
 - [202305](https://github.com/lfapac-open-source-evangelist/community/wiki/202305)
 - [202306](https://github.com/lfapac-open-source-evangelist/community/wiki/202306)
-
+- [202307](https://github.com/lfapac-open-source-evangelist/community/wiki/202307)
+- [202308](https://github.com/lfapac-open-source-evangelist/community/wiki/202308)
+- [202309](https://github.com/lfapac-open-source-evangelist/community/wiki/202309)
+- [202310](https://github.com/lfapac-open-source-evangelist/community/wiki/202310)
+- [202311](https://github.com/lfapac-open-source-evangelist/community/wiki/202311)
+- [202312](https://github.com/lfapac-open-source-evangelist/community/wiki/202312)
+ 
 [Meeting Minutes Template](https://github.com/lfapac-open-source-evangelist/community/wiki/Template-monthly-meeting)
 
 ## Archived History Minutes
