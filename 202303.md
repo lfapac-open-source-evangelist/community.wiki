@@ -1,19 +1,26 @@
 # Meeting Minutes of Feb
 
 - **Time** : Feb 8,20:00-21:00 China Time
-- Zoom Meeting ID: **99387526368**
-- Host： Zhao Zhenhua
+- Zoom Meeting ID : **99387526368**
+- Record Link : 
+- Host: Zhao Zhenhua
 
 ## Attendee
 
 - Zhao Zhenhua
 - 
 
-## Record
-
 ## Topics
 
-Sync work information and schedule. (20min)
+- Rich is drafting Enanglist chater, suggestions are welcomed.
+
+## Events
+
+- LF APAC Open Source Summint
+- IOSF Shanghai 2023
+- Comming events?
+
+## SIG Update
 
 ### OpenSSF
 
@@ -23,6 +30,9 @@ Sync work information and schedule. (20min)
 
 ### Blockchain
 
+- Rich scheduled SIG meeting to tomorrow.
+- Merge Metaverser, blockchain and .. into one SIG?
+
 ### CNCF
 
 ### Hardware
@@ -31,10 +41,4 @@ Sync work information and schedule. (20min)
 
 ### Edge
 
-Do you need help? If yes, what's that? (unknown)
-
-## IOSF in Shanghai （10min）
-
-In the next month, do you have plans to organize a meetup or other event? (3min)
-
-other things(what about OpenSSF? most popular topic recently). (10min)
+## Free discussion
