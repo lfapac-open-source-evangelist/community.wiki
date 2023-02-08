@@ -1,4 +1,4 @@
-# Welcome to the Linux Foundation APAC Evangelist community!
+# Welcome to the Linux Foundation APAC Evangelist Community
 
 ## Working Groups / Special Interest Groups
 
